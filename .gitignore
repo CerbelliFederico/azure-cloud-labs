@@ -1,0 +1,15 @@
+# Never commit real settings
+local.settings.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# Azure Functions
+bin/
+obj/
+.python_packages/
